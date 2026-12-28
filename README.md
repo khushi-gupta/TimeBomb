@@ -109,6 +109,10 @@ To see every stage without waiting, add a launch argument under **Product > Sche
 - `-samples 90,5400` makes goals with that many seconds left
 - `-samples empty` clears everything
 
+## License
+
+Time Bomb is open source under the [MIT License](LICENSE). Use it, change it and share it.
+
 ---
 
 <p align="center"><strong>The clock is running either way. Go and finish something.</strong></p>
